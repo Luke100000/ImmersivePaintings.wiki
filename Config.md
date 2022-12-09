@@ -30,3 +30,8 @@ public int maxUserImageWidth = 4096;
 public int maxUserImageHeight = 4096;
 public int maxUserImages = 1000;
 ```
+
+Toggles the players tab and allow player to share their paintings.
+```java
+public boolean showOtherPlayersPaintings = true;
+```
