@@ -10,7 +10,8 @@ In general, just add .pngs (and only pngs!) with a json file describing it:
 	"author": "Your Name",
 	"resolution": 16,
 	"width": 5,
-	"height": 3
+	"height": 3,
+        "graffiti": false
 }
 ```
 
