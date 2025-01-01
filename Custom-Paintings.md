@@ -1,9 +1,9 @@
 In addition to uploading paintings via in-game, you can add datapacks.
 
-Instead of a proper docu, here is a example datapack:
-https://github.com/Luke100000/ImmersivePaintings/tree/1.19/exampleDataPack
+Instead of a proper docu, here is an example datapack:
+https://github.com/Luke100000/ImmersivePaintings/tree/1.20.1/exampleDataPack
 
-In general, just add .pngs (and only pngs!) with a json file describing it:
+In general, just add .pngs (and only pngs!) with a JSON file describing it:
 ```json
 {
 	"name": "Your Painting Name",
@@ -17,4 +17,4 @@ In general, just add .pngs (and only pngs!) with a json file describing it:
 
 Remember that file names may only contain lower case a-z, 0-9 and _.
 
-Here the link to the DataPack wiki, might be helpful: https://minecraft.fandom.com/wiki/Data_pack
+Here the link to the Data pack wiki, might be helpful: https://minecraft.wiki/w/Data_pack
